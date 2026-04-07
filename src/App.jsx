@@ -1,17 +1,25 @@
-import Separation from "./components/Separation";
-import ArrayPush from "./components/ArrayPush";
-import ArrayUnshift from "./components/Arrayunshift";
-import ArrayUpdate from "./components/ArrayUpdate";
 import ListaAlunos from "./components/ListaAlunos";
+import './components/estilo/estilizacao.css'
 
 export default function App(){
   return(
-    <div style={{margin: "20px"}}>
-    <h1>Sistema de Alunos</h1>
-    <h3>Mini projeto React</h3>
-    <div class="lista">
-    <ListaAlunos></ListaAlunos>
+    <div>
+      <div id="react">
+        <h1>Sistema de Alunos</h1>
+        <h3>Mini projeto React</h3>
+      </div>
+    
+   
+      <div id="lista">
+        <ListaAlunos></ListaAlunos>
+      </div>
+
+
+      <div id="rodape">
+          <h4>Site Desenvolvido Por Rafael Bonaldi e Raphael Negreiro</h4>
+      </div>
     </div>
-    </div>
+
+   
   )
 }

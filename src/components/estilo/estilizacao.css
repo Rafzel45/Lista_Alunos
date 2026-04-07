@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+
+
+/*Div React*/
+
+
+h1 {
+    margin: 8px auto;
+    padding: 15px;
+    font-size: 3.0em;
+    text-align: center;
+    color: white
+}
+
+h3{
+    margin: 8px auto ;
+    margin-bottom: 12px;
+    padding: 15px;
+    font-size: 35px;
+    font-style: italic;
+    text-decoration: underline;
+    text-align: center;
+    justify-content: center;
+    color:  #ec9455e3
+}
+
+#react{
+    background-color:   #1a4391;
+    height: 120px;
+    margin: 20px;
+}
+
+
+/*Div Lista*/
+
+
+.clique{
+    border-radius: 13px;
+    border-style: double;
+    border-color:   #c48e67 ;
+    padding: 9px;
+    margin-top: 30px;
+    margin-left: 14px;
+    margin-right: 14px;
+    color:  black;
+    background-color: #ec9455e3;
+    font-size: 17px;
+}
+
+.clique:hover{
+    transition: 0.5s;
+    background-color:   #7c3400 ;
+    box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.5);
+
+}
+
+
+#lista{
+    background-color: #1a4391 ;
+    margin-top: 60px;
+    margin-left: 20px;
+    margin-right: 20px;
+    height: 184px; 
+}
+
+p{
+    font-size: 1.7rem;
+    color: white
+    
+}
+
+
+
+/*Rodapé*/
+
+#rodape{
+    margin-top: 60px;
+    margin-left: 20px;
+    margin-right: 20px;
+    text-align: center;
+	padding: 15px;
+	background: #1a4391;
+    color:  #ec9455e3
+}
